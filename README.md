@@ -1,1 +1,1 @@
-https://enriqueherrero28-ship-it.github.io/Corazon/corazon.html
+https://enriqueherrero28-ship-it.github.io/corazon/corazon.html
